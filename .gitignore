@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+.env
+*.db
+
+# Node
+node_modules/
+dist/
+
+# Uploads & reports
+backend/uploads/
+backend/reports/
+backend/models/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Thumbs.db
